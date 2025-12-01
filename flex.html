@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3-column Layout using flexbox</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }        
+        header,footer{
+            background-color: rgb(170, 124, 124);
+            padding: 20px;
+            color:azure
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+            gap:20px;
+            padding:20px;
+            flex-wrap: no wrap;/*makes it responsive*/
+        }
+        .box {
+            background-color: rgb(240, 239, 238);
+            border: 2px solid rgb(239, 130, 130);
+            padding: 20px;
+            flex: 1 1 30%;/*flexible width*/
+            min-width:250px;/*helps responsiveness*/
+            
+        }
+        </style>
+    </head>
+<body>
+    <header>Programming Language</header>
+    <main class="container">
+        <div class="box">C++</div>
+        <div class="box">Python</div>
+        <div class="box">C</div>
+    </main>
+    <footer>&copy;cgcuniversity.ac.in</footer>
+    
+</body>
+</html>
